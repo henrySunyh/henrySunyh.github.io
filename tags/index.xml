@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags on Hugo Profile</title>
+    <link>https://henrySunyh.github.io/tags/</link>
+    <description>Recent content in Tags on Hugo Profile</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 01 Aug 2024 10:00:00 +0800</lastBuildDate>
+    <atom:link href="https://henrySunyh.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MIT</title>
+      <link>https://henrySunyh.github.io/tags/mit/</link>
+      <pubDate>Thu, 01 Aug 2024 10:00:00 +0800</pubDate>
+      <guid>https://henrySunyh.github.io/tags/mit/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>暑校</title>
+      <link>https://henrySunyh.github.io/tags/%E6%9A%91%E6%A0%A1/</link>
+      <pubDate>Thu, 01 Aug 2024 10:00:00 +0800</pubDate>
+      <guid>https://henrySunyh.github.io/tags/%E6%9A%91%E6%A0%A1/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>北京</title>
+      <link>https://henrySunyh.github.io/tags/%E5%8C%97%E4%BA%AC/</link>
+      <pubDate>Mon, 01 Jul 2024 10:00:00 +0800</pubDate>
+      <guid>https://henrySunyh.github.io/tags/%E5%8C%97%E4%BA%AC/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>实习</title>
+      <link>https://henrySunyh.github.io/tags/%E5%AE%9E%E4%B9%A0/</link>
+      <pubDate>Mon, 01 Jul 2024 10:00:00 +0800</pubDate>
+      <guid>https://henrySunyh.github.io/tags/%E5%AE%9E%E4%B9%A0/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>晚会</title>
+      <link>https://henrySunyh.github.io/tags/%E6%99%9A%E4%BC%9A/</link>
+      <pubDate>Sun, 31 Dec 2023 20:00:00 +0800</pubDate>
+      <guid>https://henrySunyh.github.io/tags/%E6%99%9A%E4%BC%9A/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>跨年</title>
+      <link>https://henrySunyh.github.io/tags/%E8%B7%A8%E5%B9%B4/</link>
+      <pubDate>Sun, 31 Dec 2023 20:00:00 +0800</pubDate>
+      <guid>https://henrySunyh.github.io/tags/%E8%B7%A8%E5%B9%B4/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Emoji Support</title>
+      <link>https://henrySunyh.github.io/tags/emoji-support/</link>
+      <pubDate>Sat, 03 Apr 2021 22:53:58 +0530</pubDate>
+      <guid>https://henrySunyh.github.io/tags/emoji-support/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Example</title>
+      <link>https://henrySunyh.github.io/tags/example/</link>
+      <pubDate>Sat, 03 Apr 2021 22:53:58 +0530</pubDate>
+      <guid>https://henrySunyh.github.io/tags/example/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sample</title>
+      <link>https://henrySunyh.github.io/tags/sample/</link>
+      <pubDate>Sat, 03 Apr 2021 22:53:58 +0530</pubDate>
+      <guid>https://henrySunyh.github.io/tags/sample/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Placeholder Text</title>
+      <link>https://henrySunyh.github.io/tags/placeholder-text/</link>
+      <pubDate>Sat, 03 Apr 2021 22:41:10 +0530</pubDate>
+      <guid>https://henrySunyh.github.io/tags/placeholder-text/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
